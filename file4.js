@@ -11,7 +11,7 @@ const user={
         console.log(this)
     }
 };
-
+ 
 user.welcome();
 user.name="ajay";
 user.welcome();
