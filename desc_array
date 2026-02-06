@@ -1,0 +1,22 @@
+let numbers=[10,20,30];
+let [a,b,c]=numbers; // equals ke bagal wale mein poori value aa jayegi
+
+console.log(a);
+console.log(b);
+console.log(c);
+
+let data=[1,2];
+let [x=10,y=20]=data; // is line 8 does not exist, 
+console.log(x);
+
+let p=5;
+let q=10;
+[p,q]=[q,p];
+// p,q=q,p; no swapping value of q gets reassigned to q and p is along, hence no operation;
+
+console.log(p);
+console.log(q);
+
+let colo=["red","g","b"]; //First and third get ignored
+let[,second]=colo;
+console.log(second);
