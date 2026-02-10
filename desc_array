@@ -6,7 +6,7 @@ console.log(b);
 console.log(c);
 
 let data=[1,2];
-let [x=10,y=20]=data; // is line 8 does not exist, 
+let [x=10,y=20]=data; // if line 8 does not exist, 
 console.log(x);
 
 let p=5;
